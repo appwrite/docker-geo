@@ -12,7 +12,7 @@ RUN composer install --ignore-platform-reqs --optimize-autoloader \
     --no-plugins --no-scripts --prefer-dist \
     `if [ "$TESTING" != "true" ]; then echo "--no-dev"; fi`
 
-FROM appwrite/base:2.2.11@sha256:d4a5d23eef42690bae5d6d00aa0555d22042f1dbfff1bdcc835fd6d144aa147a AS final
+FROM appwrite/base:2.6.2@sha256:541abe0f7b66a08962250bbbf7a67e1780da3a35e4a347d891161a399dc56530 AS final
 
 RUN apk upgrade --no-cache
 
